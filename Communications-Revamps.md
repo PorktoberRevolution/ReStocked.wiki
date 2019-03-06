@@ -1,0 +1,1 @@
+Antennae power level 10k

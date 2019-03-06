@@ -9,12 +9,14 @@
 * [Science](https://github.com/PorktoberRevolution/ReStocked/wiki/Science-Revamps)
 
 **Restock+ parts**
-* [Command]()
-* [Engines]()
-* [Fuel Tanks]()
-* [Control]()
-* [Coupling]()
-* [Utility]()
+* [Command](https://github.com/PorktoberRevolution/ReStocked/wiki/New-Command-Parts)
+* [Engines](https://github.com/PorktoberRevolution/ReStocked/wiki/New-Engines)
+* [Fuel Tanks](https://github.com/PorktoberRevolution/ReStocked/wiki/New-Fuel-Tanks)
+* [Control](https://github.com/PorktoberRevolution/ReStocked/wiki/New-Control-Parts)
+* [Coupling](https://github.com/PorktoberRevolution/ReStocked/wiki/New-Coupling-Parts)
+* [Utility](https://github.com/PorktoberRevolution/ReStocked/wiki/New-Utility-Parts)
+* [Communications](https://github.com/PorktoberRevolution/ReStocked/wiki/New-Communications-Parts)
+* [Science](https://github.com/PorktoberRevolution/ReStocked/wiki/New-Science-Parts)
 
 **Artistic Guidelines**
 

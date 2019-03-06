@@ -1,4 +1,4 @@
-
+List of Squad parts
 
 ### Mk1 Commmand Pod
 ![][shield:restock-0.1.0] ![][shield:redone]
@@ -33,18 +33,25 @@
 ![][shield:restock-0.1.0] ![][shield:redone]
 ### Mk1 Cockpit
 ![][shield:outscope]
+Porkjet authored part, quality is good
 ### Mk1 Inline Cockpit
 ![][shield:outscope]
+Porkjet authored part, quality is good
 ### Mk2 Cockpit
 ![][shield:outscope]
+Porkjet authored part, quality is good
 ### Mk2 Inline Cockpit
 ![][shield:outscope]
+Porkjet authored part, quality is good
 ### Mk3 Cockpit
 ![][shield:outscope]
+Porkjet authored part, quality is good
 ### MK2 Drone Core
 ![][shield:outscope]
+Porkjet authored part, quality is good
 ### EEAS-1 External Command Seat
 ![][shield:outscope]
+Doesn't seem worth doing
 
 [shield:redone]: https://img.shields.io/badge/Redone-brightgreen.svg
 [shield:variants]: https://img.shields.io/badge/New_Variants-orange.svg

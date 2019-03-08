@@ -8,12 +8,12 @@ List of Squad Payload parts that are candidates for replacement.
 ### Service Bay (1.25m) ![][shield:restock-0.1.0] ![][shield:redone] ![][shield:variants]
 ### Service Bay (2.5m) ![][shield:restock-0.1.0] ![][shield:redone] ![][shield:variants]
 ## Cargo Bays
-### Mk2 Cargo Bay CRG-04  ![][shield:restock-outscope]
-### Mk2 Cargo Bay CRG-08 ![][shield:restock-outscope]
-### Mk3 Cargo Bay CRG-25 ![][shield:restock-outscope]
-### Mk3 Cargo Bay CRG-50 ![][shield:restock-outscope]
-### Mk3 Cargo Bay CRG-100 ![][shield:restock-outscope]
-### Mk3 Cargo Ramp ![][shield:restock-outscope]
+### Mk2 Cargo Bay CRG-04 ![][shield:outscope]
+### Mk2 Cargo Bay CRG-08 ![][shield:outscope]
+### Mk3 Cargo Bay CRG-25 ![][shield:outscope]
+### Mk3 Cargo Bay CRG-50 ![][shield:outscope]
+### Mk3 Cargo Bay CRG-100 ![][shield:outscope]
+### Mk3 Cargo Ramp ![][shield:outscope]
 
 
 [shield:redone]: https://img.shields.io/badge/Redone-brightgreen.svg

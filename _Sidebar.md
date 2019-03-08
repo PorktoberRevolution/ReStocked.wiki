@@ -15,7 +15,7 @@
 * [Science](https://github.com/PorktoberRevolution/ReStocked/wiki/Science-Revamps)
 * [Resources](https://github.com/PorktoberRevolution/ReStocked/wiki/Resource-Revamps)
 
-**Restock+ parts**
+**Restock+ Parts**
 * [Command](https://github.com/PorktoberRevolution/ReStocked/wiki/New-Command-Parts)
 * [Engines](https://github.com/PorktoberRevolution/ReStocked/wiki/New-Engines)
 * [Fuel Tanks](https://github.com/PorktoberRevolution/ReStocked/wiki/New-Fuel-Tanks)

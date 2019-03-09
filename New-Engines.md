@@ -1,19 +1,19 @@
 New parts supplied by Restock+ in the Engines category.
 ## Liquid Fuel Engines
 ### Mk-1H 'Torch' Liquid Fuel Engine ![][shield:restock-0.1.0]
-Small and power 0.625m lifter engine.
+Small and power 0.625m lifter engine. Standard, boattail and compact variants.
 
 ###  LV-T15 'Valiant' Liquid Fuel Engine ![][shield:restock-0.1.0]
-Entry level 1.25m engine with medium thrust capability. 
+Entry level 1.25m engine with medium thrust capability. Standard, boattail and compact variants.
 
 ###  LV-303 'Pug' Liquid Fuel Engine ![][shield:restock-0.1.0]
-Entry level 1.25m vacuum engine with low thrust. 
+Entry level 1.25m vacuum engine with low thrust. Standard, boattail and compact variants.
 
 ### KR-1 'Boar' Liquid Fuel Engine ![][shield:restock-0.1.0]
-Single engine taken from the Twin Boar. Inefficient but very powerful 
+Single engine taken from the Twin Boar. Inefficient but very powerful. Standard, boattail and compact variants.
 
 ### KR-10A 'Corgi' Liquid Fuel Engine Cluster ![][shield:restock-0.1.0]
-Large 3.75m vacuum engine cluster with great efficiency
+Large 3.75m vacuum engine cluster with great efficiency. Standard and compact variants.
 
 ## Solid Fuel Engines
 ###  RT-1 'Mallet' Solid Rocket Booster ![][shield:restock-0.1.0]

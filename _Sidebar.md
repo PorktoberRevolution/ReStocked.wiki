@@ -16,10 +16,13 @@
 * [Resources](https://github.com/PorktoberRevolution/ReStocked/wiki/Resource-Revamps)
 
 **Restock+ Parts**
+* [Aerodynamics](https://github.com/PorktoberRevolution/ReStocked/wiki/New-Aero-Parts)
 * [Command](https://github.com/PorktoberRevolution/ReStocked/wiki/New-Command-Parts)
 * [Engines](https://github.com/PorktoberRevolution/ReStocked/wiki/New-Engines)
 * [Fuel Tanks](https://github.com/PorktoberRevolution/ReStocked/wiki/New-Fuel-Tanks)
 * [Control](https://github.com/PorktoberRevolution/ReStocked/wiki/New-Control-Parts)
+* [Structural](https://github.com/PorktoberRevolution/ReStocked/wiki/New-Structural-Parts)
+* [Electrical](https://github.com/PorktoberRevolution/ReStocked/wiki/New-Electrical-Parts)
 * [Coupling](https://github.com/PorktoberRevolution/ReStocked/wiki/New-Coupling-Parts)
 * [Utility](https://github.com/PorktoberRevolution/ReStocked/wiki/New-Utility-Parts)
 * [Communications](https://github.com/PorktoberRevolution/ReStocked/wiki/New-Communications-Parts)

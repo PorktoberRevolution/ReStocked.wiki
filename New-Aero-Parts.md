@@ -1,7 +1,7 @@
 New parts supplied by Restock+ in the Aerodynamics category.
 ## Nose Cones
 ### Protective Rocket Nose Mk18 ![][shield:restock-0.1.0]
-1.875m nosecone of considerable pointiness
+1.875m nosecone of considerable pointiness. White, Black and White and Grey/Orange variants.
 
 
 [shield:redone]: https://img.shields.io/badge/Redone-brightgreen.svg

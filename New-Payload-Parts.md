@@ -1,9 +1,9 @@
 New parts supplied by Restock+ in the Payload category.
-## Fairing
+## Fairings
 ### AE-FF0 Airstream Protective Shell ![][shield:restock-0.1.0]
-A 0.625mm fairing base. 
+A 0.625mm fairing base. White, Black and White and Grey/Orange variants
 ### AE-FF1-L Airstream Protective Shell ![][shield:restock-0.1.0] ![][shield:makinghistory]
-A 1.875m fairing base. Replaces the Making History fairing base if installed. 
+A 1.875m fairing base. Replaces the Making History fairing base if installed. White, Black and White and Grey/Orange variants.
 
 [shield:redone]: https://img.shields.io/badge/Redone-brightgreen.svg
 [shield:variants]: https://img.shields.io/badge/New_Variants-orange.svg

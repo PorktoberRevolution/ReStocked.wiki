@@ -23,6 +23,7 @@
 * [Control](https://github.com/PorktoberRevolution/ReStocked/wiki/New-Control-Parts)
 * [Structural](https://github.com/PorktoberRevolution/ReStocked/wiki/New-Structural-Parts)
 * [Electrical](https://github.com/PorktoberRevolution/ReStocked/wiki/New-Electrical-Parts)
+* [Payload](https://github.com/PorktoberRevolution/ReStocked/wiki/New-Payload-Parts)
 * [Coupling](https://github.com/PorktoberRevolution/ReStocked/wiki/New-Coupling-Parts)
 * [Utility](https://github.com/PorktoberRevolution/ReStocked/wiki/New-Utility-Parts)
 * [Communications](https://github.com/PorktoberRevolution/ReStocked/wiki/New-Communications-Parts)

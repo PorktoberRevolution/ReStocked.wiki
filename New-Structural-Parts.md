@@ -1,7 +1,7 @@
 New parts supplied by Restock+ in the structural category.
 ## Adapters and Couplers
 ### Kerbodyne ADTP-2-3A ![][shield:restock-0.1.0]
-A version of the ADTP-2-3 that is hollow for putting things inside. 
+A version of the ADTP-2-3 that is hollow for putting things inside. White, Black and White, and Orange variants. 
 ### Kerbodyne SKLE-2-3 ![][shield:restock-0.1.0]
 A skeletal 3.75m to 2.5m adapter which looks cool on upper stages
 

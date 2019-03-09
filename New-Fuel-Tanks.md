@@ -1,19 +1,19 @@
 New parts supplied by Restock+ in the Fuel Tank category.
 ## Rocket Fuel Tanks
 ### Kerbodyne S3-3600 Nosecone Tank ![][shield:restock-0.1.0]
-A fuelled 3.75m nosecone
+A fuelled 3.75m nosecone. Black and White and Orange variants. 
 ### Kerbodyne S3-1800 Tank ![][shield:restock-0.1.0]
-A flat 3.75m tank of squished size
+A flat 3.75m tank of squished size. Black and White and Orange variants. 
 ### Oscar-C Fuel Tank ![][shield:restock-0.1.0]
-A 0.625m fuel tank twice the size of the Oscar-B
+A 0.625m fuel tank twice the size of the Oscar-B. Metal and Black and White variants. 
 ### Oscar-D Fuel Tank ![][shield:restock-0.1.0]
-A 0.625m fuel tank 4x the size of the Oscar-B
+A 0.625m fuel tank 4x the size of the Oscar-B. Metal and Black and White variants.
 ### Oscar-E Fuel Tank ![][shield:restock-0.1.0]
-A 0.625m fuel tank 8x the size of the Oscar-B
+A 0.625m fuel tank 8x the size of the Oscar-B. Metal and Black and White variants.
 
 ## Monopropellant Tanks
 ### Stratus-V Miniature Monopropellant Tank ![][shield:restock-0.1.0]  ![][shield:makinghistory]
-
+Tiny monopropellant tank. Replaces the similar Making History part if installed. 
 
 [shield:redone]: https://img.shields.io/badge/Redone-brightgreen.svg
 [shield:variants]: https://img.shields.io/badge/New_Variants-orange.svg

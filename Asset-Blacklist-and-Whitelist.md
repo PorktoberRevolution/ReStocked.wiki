@@ -61,9 +61,9 @@ Squad/Parts/Science/GooExperiment/GooExperiment.dds
 Squad/Parts/Science/GooExperiment/GooExperiment.mu
 ```
 
-## Syntax Examples
+# Syntax Examples
 
-### Directories
+## Directories
 
 ```
 Squad/Parts/Aero/aerodynamicNoseCone/
@@ -75,7 +75,7 @@ Squad/Parts/Aero/aerodynamicNoseCone/Rockomax_Adapters_diffuse.dds
 Squad/Parts/Aero/aerodynamicNoseCone/Rockomax_Adapters_normal.dds
 ```
 
-### Wildcards
+## Wildcards
 
 ```
 Squad/Parts/Aero/cones/ConesDiffuse*.dds
@@ -87,7 +87,7 @@ Squad/Parts/Aero/cones/ConesDiffuse_Orange.dds
 Squad/Parts/Aero/cones/ConesDiffuse_White.dds
 ```
 
-### Extensions
+## Extensions
 
 ```
 Squad/Parts/Aero/miniIntake/SmallIntake

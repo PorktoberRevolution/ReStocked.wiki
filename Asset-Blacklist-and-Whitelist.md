@@ -28,7 +28,7 @@ Any number of blacklist/whitelist files can be present and will all be read.  Bl
 * If no extension is specified, any file with that name will be matched (it will ignore the extension)
 * Wildcards (`*`) can be present in a path and will match anything but cannot cross directory boundaries
 
-## Practical Example
+# Practical Example
 
 Let's say you use the stock mystery goo model somewhere in your mod.  Evidently this will be a problem because ReStock blacklists it.  You will probably see something like this in the log
 

@@ -1,3 +1,6 @@
+**Mod Information**
+* [Whitelist and Blacklist](https://github.com/PorktoberRevolution/ReStocked/wiki/Asset-Blacklist-and-Whitelist)
+
 **Restock Parts**
 * [Aerodynamic](https://github.com/PorktoberRevolution/ReStocked/wiki/Aero-Revamps)
 * [Command](https://github.com/PorktoberRevolution/ReStocked/wiki/Command-Revamps)

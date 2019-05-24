@@ -25,6 +25,9 @@ Mini RCS block with five thrusters for maximum versatility
 ### Small Radial Gyroscope ![][shield:restock-0.1.0]
 Radially mountable reaction wheel assembly
 
+### Medium Reaction Wheel Assembly ![][shield:restock-0.2.0]
+1.875m reaction wheel assembly
+
 [shield:redone]: https://img.shields.io/badge/Redone-brightgreen.svg
 [shield:variants]: https://img.shields.io/badge/New_Variants-orange.svg
 [shield:normal]: https://img.shields.io/badge/Normal_Maps-purple.svg

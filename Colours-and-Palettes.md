@@ -16,5 +16,5 @@ Where Role doesn't provide enough distinction (eg. between fuel tanks, liquid fu
 * 
 
 
-[shield:rockomax-orange]: ![](https://img.shields.io/static/v1.svg?label=&message=Rockomax%20Orange&color=#D88342&style=flat-square)
-![](https://img.shields.io/static/v1.svg?label=&message=Rockomax%20Orange&color=orange&style=flat-square)
+[rockomax-orange]: https://img.shields.io/static/v1.svg?label=&message=Rockomax%20Orange&color=#D88342&style=flat-square)
+![](https://img.shields.io/static/v1.svg?label=&message=Rockomax%20Orange&color=orange&style=flat-square

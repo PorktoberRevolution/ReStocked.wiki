@@ -52,9 +52,9 @@ Huge 3.75m monopropellant tank.
 ## Ore Tanks
 
 ### Medium Holding Tank ![][shield:restock-0.2.0] 
-1.875m Ore tank.
+1.875m ore tank.
 ### Jumbo Holding Tank ![][shield:restock-0.2.0] 
-3.75m Ore tank.
+3.75m ore tank.
 
 [shield:redone]: https://img.shields.io/badge/Redone-brightgreen.svg
 [shield:variants]: https://img.shields.io/badge/New_Variants-orange.svg

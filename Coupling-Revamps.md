@@ -22,7 +22,6 @@ List of Squad Coupling parts that are candidates for replacement.
 ### Mk2 Clamp-O-Tron ![][shield:restock-0.2.0]
 Note: only port needs to be replaced
 ### Advanced Grabbing Unit ![][shield:restock-0.2.0] ![][shield:redone]
-Unclear if this is going to be redone
 
 [shield:redone]: https://img.shields.io/badge/Redone-brightgreen.svg
 [shield:variants]: https://img.shields.io/badge/New_Variants-orange.svg

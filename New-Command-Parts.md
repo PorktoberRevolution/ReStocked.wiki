@@ -1,10 +1,16 @@
 New parts supplied by Restock+ in the command category.
 ## Probe Cores
+
+###RC-XS1 Remote Guidance Unit ![][shield:restock-0.2.0]
+Tiny sized 0.625m guidance unit. 
+
+### RC-M001 Remote Guidance Unit ![][shield:restock-0.2.0]
+Medium sized 1.875m guidance unit. 
+
 ### RC-XL001 Remote Guidance Unit ![][shield:restock-0.1.0]
 Large 3.75m guidance unit which can deliver strong torques. Serves the purpose of drone core and reaction wheel. Happens to be hollow!
 
-### RC-02M Remote Guidance Unit ![][shield:restock-0.2.0]
-Medium sized 1.875m guidance unit. 
+
 
 [shield:redone]: https://img.shields.io/badge/Redone-brightgreen.svg
 [shield:variants]: https://img.shields.io/badge/New_Variants-orange.svg

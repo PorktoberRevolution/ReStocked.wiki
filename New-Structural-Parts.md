@@ -1,5 +1,10 @@
 New parts supplied by Restock+ in the structural category.
 ## Adapters and Couplers
+
+### FL-XA15 Adapter ![][shield:restock-0.2.0]
+A flat 1.875 to 1.25m adapter. Comes in Black and White, White, Orange and Metallic variants.
+### FL-XA30 Adapter ![][shield:restock-0.2.0]
+A flat 1.875 to 2.5m adapter. Comes in Black and White, White, Orange and Metallic variants.
 ### Kerbodyne ADTP-2-3A ![][shield:restock-0.1.0]
 A version of the ADTP-2-3 that is hollow for putting things inside. White, Black and White, and Orange variants. 
 ### Kerbodyne SKLE-2-3 ![][shield:restock-0.1.0]

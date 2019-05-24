@@ -5,7 +5,7 @@ List of Squad Thermal parts that are candidates for replacement.
 ### Heat Shield (1.25m) ![][shield:restock-0.1.0] ![][shield:redone] ![][shield:variants]
 ### Heat Shield (2.5m) ![][shield:restock-0.1.0] ![][shield:redone] ![][shield:variants]
 ### Heat Shield (3.75m) ![][shield:restock-0.1.0] ![][shield:redone] ![][shield:variants]
-### Heat Shield (105m) ![][shield:restock-0.2.0]
+### Heat Shield (10m) ![][shield:restock-0.2.0]
 ## Radiators
 ### Radiator Panel (edge) ![][shield:restock-0.2.0] 
 ### Radiator Panel (small) ![][shield:restock-0.2.0] 

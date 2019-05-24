@@ -1,7 +1,7 @@
 New parts supplied by Restock+ in the command category.
 ## Probe Cores
 
-###RC-XS1 Remote Guidance Unit ![][shield:restock-0.2.0]
+### RC-XS1 Remote Guidance Unit ![][shield:restock-0.2.0]
 Tiny sized 0.625m guidance unit. 
 
 ### RC-M001 Remote Guidance Unit ![][shield:restock-0.2.0]

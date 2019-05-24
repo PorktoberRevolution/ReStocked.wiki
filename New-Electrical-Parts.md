@@ -9,6 +9,7 @@ Large 3.75m battery.
 ## Fuel Cells
 ### Monopropellant APU  ![][shield:restock-0.2.0]
 Monopropellant-powered fuel cell. 
+
 [shield:redone]: https://img.shields.io/badge/Redone-brightgreen.svg
 [shield:variants]: https://img.shields.io/badge/New_Variants-orange.svg
 [shield:normal]: https://img.shields.io/badge/Normal_Maps-purple.svg

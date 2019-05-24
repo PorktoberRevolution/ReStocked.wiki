@@ -56,9 +56,9 @@ List of Squad Fuel Tank class parts that are candidates for replacement.
 ### PB-X750 Xenon Container ![][shield:restock-0.1.0] ![][shield:redone]
 ### PB-X50R Xenon Container ![][shield:restock-0.1.0] ![][shield:redone]
 ## Ore Tanks
-### Radial Holding Tank ![][shield:restock-0.2.0]
-### Small Holding Tank ![][shield:restock-0.2.0]
-### Large Holding Tank ![][shield:restock-0.2.0]
+### Radial Holding Tank ![][shield:restock-0.2.0] ![][shield:redone]
+### Small Holding Tank ![][shield:restock-0.2.0] ![][shield:redone]
+### Large Holding Tank ![][shield:restock-0.2.0] ![][shield:redone]
 
 [shield:redone]: https://img.shields.io/badge/Redone-brightgreen.svg
 [shield:variants]: https://img.shields.io/badge/New_Variants-orange.svg

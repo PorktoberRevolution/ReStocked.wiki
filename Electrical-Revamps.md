@@ -16,8 +16,8 @@ List of Squad Electrical parts that are candidates for replacement.
 ### Z-1k Rechargeable Battery Bank ![][shield:restock-0.1.0] ![][shield:redone]
 ### Z-4k Rechargeable Battery Bank ![][shield:restock-0.1.0] ![][shield:redone]
 ## Fuel Cells
-### Fuel Cell ![][shield:restock-0.2.0]
-### Fuel Cell Array  ![][shield:restock-0.2.0]
+### Fuel Cell ![][shield:restock-0.2.0] ![][shield:redone]
+### Fuel Cell Array  ![][shield:restock-0.2.0] ![][shield:redone]
 ## RTGs
 ### PB-NUK Radioisotope Thermoelectric Generator ![][shield:restock-0.1.0] ![][shield:redone]
 

@@ -12,6 +12,9 @@ Entry level 1.25m vacuum engine with low thrust. Standard, boattail and compact 
 ### KR-1 'Boar' Liquid Fuel Engine ![][shield:restock-0.1.0]
 Single engine taken from the Twin Boar. Inefficient but very powerful. Standard, boattail and compact variants.
 
+## LV-N410 '' Atomic Rocket Engine ![][shield:restock-future]
+2.5m nuclear engine. Standard and compact variants. 
+
 ### KR-10A 'Corgi' Liquid Fuel Engine Cluster ![][shield:restock-0.1.0]
 Large 3.75m vacuum engine cluster with great efficiency. Standard and compact variants.
 

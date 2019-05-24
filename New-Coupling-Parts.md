@@ -11,6 +11,10 @@ Tiny radial decoupler
 ### Clamp-O-Tron Docking Port 'Grande'  ![][shield:restock-0.1.0]
 Large 3.75m docking port
 
+## Other
+### Advanced Grabbing Unit Junior ![][shield:restock-0.2.0]
+A 0.625m version of the classing Klaw.
+
 [shield:redone]: https://img.shields.io/badge/Redone-brightgreen.svg
 [shield:variants]: https://img.shields.io/badge/New_Variants-orange.svg
 [shield:normal]: https://img.shields.io/badge/Normal_Maps-purple.svg

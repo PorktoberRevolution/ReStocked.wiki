@@ -1,5 +1,8 @@
 New parts supplied by Restock+ in the Electrical category.
 ## Batteries
+### Z-2500 Rechargeable Battery Bank ![][shield:restock-0.2.0]
+1.875m battery. 
+
 ### Z-10K Rechargeable Battery Bank ![][shield:restock-0.1.0]
 Large 3.75m battery. 
 

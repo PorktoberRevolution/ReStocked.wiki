@@ -49,6 +49,13 @@ Medium 1.875m monopropellant tank. Replaces the similar Making History part if i
 ### FL-S1 Monopropellant Tank ![][shield:restock-0.2.0] 
 Huge 3.75m monopropellant tank. 
 
+## Ore Tanks
+
+### Medium Holding Tank ![][shield:restock-0.2.0] 
+1.875m Ore tank.
+### Jumbo Holding Tank ![][shield:restock-0.2.0] 
+3.75m Ore tank.
+
 [shield:redone]: https://img.shields.io/badge/Redone-brightgreen.svg
 [shield:variants]: https://img.shields.io/badge/New_Variants-orange.svg
 [shield:normal]: https://img.shields.io/badge/Normal_Maps-purple.svg

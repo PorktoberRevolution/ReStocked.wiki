@@ -1,6 +1,11 @@
 New parts supplied by Restock+ in the structural category.
 ## Adapters and Couplers
-
+### Modular Girder Segment XXL ![][shield:restock-0.2.0]
+Extra-long Modular Girder Segment 
+### Modular Girder Segment Hub ![][shield:restock-0.2.0]
+Modular Girder Segment 6-way hub
+### Modular Girder Small Adapter ![][shield:restock-0.2.0]
+An adapter from 0.625m to a standard Modular Girder Segment
 ### FL-XA15 Adapter ![][shield:restock-0.2.0]
 A flat 1.875 to 1.25m adapter. Comes in Black and White, White, Orange and Metallic variants.
 ### FL-XA30 Adapter ![][shield:restock-0.2.0]

@@ -15,9 +15,9 @@ Porkjet part, unlikely to be redone
 ### Mk2-R Radial-Mount Parachute ![][shield:restock-0.1.0] ![][shield:redone]
 ### Mk12-R Radial-Mount Drogue Chute ![][shield:restock-0.1.0] ![][shield:redone]
 ## Ladders
-### Pegasus I Mobility Enhancer  ![][shield:restock-0.2.0] 
-### Kelus Mobility Enhancer ![][shield:restock-0.2.0] 
-### Kelus-LV Bay Mobility Enhancer ![][shield:restock-0.2.0] 	
+### Pegasus I Mobility Enhancer  ![][shield:restock-0.2.0] ![][shield:redone]
+### Kelus Mobility Enhancer ![][shield:restock-0.2.0] ![][shield:redone]
+### Kelus-LV Bay Mobility Enhancer ![][shield:restock-0.2.0]  ![][shield:redone]	
 ## Lights
 ### Illuminator Mk1 ![][shield:restock-0.1.0] ![][shield:redone]
 ### Illuminator Mk2 ![][shield:restock-0.1.0] ![][shield:redone]

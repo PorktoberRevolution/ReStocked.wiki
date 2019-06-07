@@ -9,6 +9,15 @@ Entry level 1.25m engine with medium thrust capability. Standard, boattail and c
 ###  LV-303 'Pug' Liquid Fuel Engine ![][shield:restock-0.1.0]
 Entry level 1.25m vacuum engine with low thrust. Standard, boattail and compact variants.
 
+###  RE-I2 'Caravel' Liquid Fuel Engine ![][shield:restock-0.2.0] ![][shield:makinghistory]
+Sustainer type 1.875m engine. If Making History is installed, this will replace the Making History Skiff.
+
+###  RE-137 'Schnauzer' Liquid Fuel Engine ![][shield:restock-0.2.0] ![][shield:makinghistory]
+Vacuum type 1.875m engine. If Making History is installed, this will replace the Making History Wolfhound.
+
+###  RK-107 'Ursa' Liquid Fuel Engine ![][shield:restock-0.2.0] ![][shield:makinghistory]
+Booster type 1.875m engine. If Making History is installed, this will replace the Making History Kodiak.
+
 ### KR-1 'Boar' Liquid Fuel Engine ![][shield:restock-0.1.0]
 Single engine taken from the Twin Boar. Inefficient but very powerful. Standard, boattail and compact variants.
 
@@ -35,5 +44,6 @@ Enormous 1.875m SRB for powerful applications
 [shield:makinghistory]: https://img.shields.io/badge/Making_History-5fbdc4.svg
 [shield:restock-0.1.0]: https://img.shields.io/badge/Scope-0.1.0-brightgreen.svg?labelColor=3460a8
 [shield:restock-0.2.0]: https://img.shields.io/badge/Scope-0.2.0-green.svg?labelColor=3460a8
+[shield:restock-0.3.0]: https://img.shields.io/badge/Scope-0.3.0-yellow.svg?labelColor=3460a8
 [shield:restock-future]: https://img.shields.io/badge/Scope-Future_Release-lightgrey.svg?labelColor=3460a8
 [shield:outscope]: https://img.shields.io/badge/Scope-Not_Planned-grey.svg?labelColor=3460a8

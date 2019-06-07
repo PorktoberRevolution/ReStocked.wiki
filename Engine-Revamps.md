@@ -17,8 +17,8 @@ List of Squad Engine class parts that are candidates for replacement.
 ###  LFB KR-1x2 "Twin-Boar" Liquid Fuel Engine  ![][shield:restock-0.1.0] ![][shield:redone] ![][shield:effects] 
 ###  Kerbodyne KR-2L+ "Rhino" Liquid Fuel Engine  ![][shield:restock-0.1.0] ![][shield:redone] ![][shield:effects] ![][shield:variants]
 ###  S3 KS-25x4 "Mammoth" Liquid Fuel Engine  ![][shield:restock-0.1.0] ![][shield:redone] ![][shield:effects] 
-###  T-1 Toroidal Aerospike "Dart" Liquid Fuel Engine  ![][shield:restock-0.2.0] ![][shield:effects] 
-###  Mk-55 "Thud" Liquid Fuel Engine  ![][shield:restock-0.2.0] ![][shield:effects] 
+###  T-1 Toroidal Aerospike "Dart" Liquid Fuel Engine  ![][shield:restock-0.3.0] ![][shield:effects] 
+###  Mk-55 "Thud" Liquid Fuel Engine  ![][shield:restock-0.3.0] ![][shield:effects] 
 ## Solid Fuel Engines
 ### Separatron I ![][shield:restock-0.1.0] ![][shield:redone] ![][shield:effects]
 ### RT-5 "Flea" Solid Fuel Booster ![][shield:restock-0.1.0] ![][shield:redone] ![][shield:effects]
@@ -47,5 +47,6 @@ Porkjet authored part, quality is good
 [shield:makinghistory]: https://img.shields.io/badge/Making_History-5fbdc4.svg
 [shield:restock-0.1.0]: https://img.shields.io/badge/Scope-0.1.0-brightgreen.svg?labelColor=3460a8
 [shield:restock-0.2.0]: https://img.shields.io/badge/Scope-0.2.0-green.svg?labelColor=3460a8
+[shield:restock-0.3.0]: https://img.shields.io/badge/Scope-0.3.0-yellow.svg?labelColor=3460a8
 [shield:restock-future]: https://img.shields.io/badge/Scope-Future_Release-lightgrey.svg?labelColor=3460a8
 [shield:outscope]: https://img.shields.io/badge/Scope-Not_Planned-grey.svg?labelColor=3460a8

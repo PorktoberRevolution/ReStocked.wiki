@@ -21,14 +21,14 @@ List of Squad Structural parts that are candidates for replacement.
 ### Cubic Octagonal Strut ![][shield:restock-0.1.0] ![][shield:redone]
 ### Octagonal Strut ![][shield:restock-0.1.0] ![][shield:redone]
 ### The Not-Rockomax Micronode ![][shield:restock-0.1.0] ![][shield:redone]
-### M-1x1 Structural Panel ![][shield:restock-0.2.0]
-### M-2x2 Structural Panel ![][shield:restock-0.2.0]
-### Modular Girder Segment ![][shield:restock-0.2.0]
-### Modular Girder Segment XL ![][shield:restock-0.2.0]
+### M-1x1 Structural Panel ![][shield:restock-0.2.0] ![][shield:variants]
+### M-2x2 Structural Panel ![][shield:restock-0.2.0] ![][shield:variants]
+### Modular Girder Segment ![][shield:restock-0.2.0] ![][shield:variants]
+### Modular Girder Segment XL ![][shield:restock-0.2.0] ![][shield:variants]
 ### Modular Girder Adapter ![][shield:restock-0.2.0]
 ### M-Beam 200 I-Beam ![][shield:restock-0.2.0]
-### M-Beam 200 I-Beam Pocket Edition ![][shield:restock-0.2.0]
-### M-Beam 650 I-Beam ![][shield:restock-0.2.0]
+### M-Beam 200 I-Beam Pocket Edition ![][shield:restock-0.2.0] ![][shield:variants]
+### M-Beam 650 I-Beam ![][shield:restock-0.2.0] ![][shield:variants]
 ### Structural Pylon ![][shield:restock-future]
 ### Small Hardpoint ![][shield:restock-future]
 
@@ -42,5 +42,6 @@ List of Squad Structural parts that are candidates for replacement.
 [shield:makinghistory]: https://img.shields.io/badge/Making_History-5fbdc4.svg
 [shield:restock-0.1.0]: https://img.shields.io/badge/Scope-0.1.0-brightgreen.svg?labelColor=3460a8
 [shield:restock-0.2.0]: https://img.shields.io/badge/Scope-0.2.0-green.svg?labelColor=3460a8
+[shield:restock-0.3.0]: https://img.shields.io/badge/Scope-0.3.0-yellow.svg?labelColor=3460a8
 [shield:restock-future]: https://img.shields.io/badge/Scope-Future_Release-lightgrey.svg?labelColor=3460a8
 [shield:outscope]: https://img.shields.io/badge/Scope-Not_Planned-grey.svg?labelColor=3460a8

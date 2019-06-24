@@ -27,6 +27,9 @@ Single engine taken from the Twin Boar. Inefficient but very powerful. Standard,
 ### KR-10A 'Corgi' Liquid Fuel Engine Cluster ![][shield:restock-0.1.0]
 Large 3.75m vacuum engine cluster with great efficiency. Standard and compact variants.
 
+###  RK-1 'Trash Panda'Vernier Engine ![][shield:restock-0.2.0] ![][shield:makinghistory]
+Radial vectored engine engine. If Making History is installed, this will replace the Making History Cub.
+
 ## Solid Fuel Engines
 ###  RT-1 'Mallet' Solid Rocket Booster ![][shield:restock-0.1.0]
 Tiny 0.625m SRB with a great punch

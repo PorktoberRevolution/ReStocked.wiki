@@ -4,12 +4,12 @@ List of Squad Resource parts that are candidates for replacement.
 ### 'Drill-O-Matic Junior' Mining Excavator ![][shield:restock-0.2.0] ![][shield:redone]
 ### 'Drill-O-Matic' Mining Excavator ![][shield:restock-0.2.0] ![][shield:redone]
 ## Scanners
-### M700 Survey Scanner ![][shield:restock-future]
-### M4435 Narrow-Band Scanner ![][shield:restock-future]
-### Surface Scanning Module ![][shield:restock-future]
+### M700 Survey Scanner ![][shield:restock-0.2.0]  
+### M4435 Narrow-Band Scanner ![][shield:restock-0.2.0] 
+### Surface Scanning Module ![][shield:restock-0.2.0] ![][shield:redone]
 ## Converters
-### Convert-O-Tron 125 ![][shield:restock-future]
-### Convert-O-Tron 250 ![][shield:restock-future]
+### Convert-O-Tron 125 ![][shield:restock-0.2.0] 
+### Convert-O-Tron 250 ![][shield:restock-0.2.0] 
 
 [shield:redone]: https://img.shields.io/badge/Redone-brightgreen.svg
 [shield:variants]: https://img.shields.io/badge/New_Variants-orange.svg

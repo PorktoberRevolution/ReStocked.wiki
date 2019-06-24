@@ -10,18 +10,18 @@ A 0.625m fuel tank 4x the size of the Oscar-B. Metal and Black and White variant
 ### Oscar-E Fuel Tank ![][shield:restock-0.1.0]
 A 0.625m fuel tank 8x the size of the Oscar-B. Metal and Black and White variants.
 ### PRBE-9 Fuel Tank ![][shield:restock-0.2.0]
-A uncovered fuel tank slightly smaller than the Oscar series, great for small probes. Long version
+A uncovered fuel tank slightly smaller than the Oscar series, great for small probes. Long version.
 ### PRBE-4 Fuel Tank ![][shield:restock-0.2.0]
-A uncovered fuel tank slightly smaller than the Oscar series, great for small probes
+A uncovered fuel tank slightly smaller than the Oscar series, great for small probes.
 
 ### FL-X1800 Fuel Tank ![][shield:restock-0.2.0] ![][shield:makinghistory]
 A standard, medium 1.875m fuel tank. Replaces the similar Making History part if installed. 
 ### FL-X900 Fuel Tank ![][shield:restock-0.2.0] ![][shield:makinghistory]
 A standard, long 1.875m fuel tank. Replaces the similar Making History part if installed. 
 ### FL-X440 Fuel Tank ![][shield:restock-0.2.0] ![][shield:makinghistory]
-A standard, short1.875m fuel tank. Replaces the similar Making History part if installed. 
+A standard, short 1.875m fuel tank. Replaces the similar Making History part if installed. 
 ### FL-X220 Fuel Tank ![][shield:restock-0.2.0] ![][shield:makinghistory]
-A standard, tiny1.875m fuel tank. Replaces the similar Making History part if installed. 
+A standard, tiny 1.875m fuel tank. Replaces the similar Making History part if installed. 
 
 ### FL-S1200 Liquid Fuel Tank ![][shield:restock-0.2.0] ![][shield:makinghistory]
 Tapered Soyuz-style tank. Replaces the similar Making History part if installed. 

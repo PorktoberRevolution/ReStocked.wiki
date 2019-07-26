@@ -1,8 +1,8 @@
 List of Squad Resource parts that are candidates for replacement. 
  
 ## Drills
-### 'Drill-O-Matic Junior' Mining Excavator ![][shield:restock-0.2.0] ![][shield:redone]
-### 'Drill-O-Matic' Mining Excavator ![][shield:restock-0.2.0] ![][shield:redone]
+### 'Drill-O-Matic Junior' Mining Excavator ![][shield:restock-0.2.0] ![][shield:redone] ![][shield:effects]
+### 'Drill-O-Matic' Mining Excavator ![][shield:restock-0.2.0] ![][shield:redone] ![][shield:effects]
 ## Scanners
 ### M700 Survey Scanner ![][shield:restock-0.2.0] ![][shield:redone] ![][shield:variants]
 ### M4435 Narrow-Band Scanner ![][shield:restock-0.2.0] ![][shield:redone] ![][shield:variants]

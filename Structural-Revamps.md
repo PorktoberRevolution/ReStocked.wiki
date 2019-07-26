@@ -33,6 +33,7 @@ List of Squad Structural parts that are candidates for replacement.
 ### Small Hardpoint ![][shield:restock-future]
 
 ## Other
+### EAS-4 Strut Connector ![][shield:restock-0.2.0] ![][shield:redone] ![][shield:variants]
 ### TT18-A Launch Stability Enhancer ![][shield:restock-future]
 
 [shield:redone]: https://img.shields.io/badge/Redone-brightgreen.svg

@@ -21,5 +21,4 @@ No real standards - but don't be ridiculous.
 Generally we try to minimize object counts in order to reduce the number of draw calls in a scene. To that end, follow the following best practices:
 * Merge all objects sharing the same material, unless absolutely it is impossible
 * Use skinned meshes (bones and armatures) instead of large quantities of objects when animating complex objects (solar panels, lots of pistons, etc). Consider this approach if you start to see object counts >20 on a single part.
-* 
 

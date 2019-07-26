@@ -11,7 +11,7 @@ List of Squad Resource parts that are candidates for replacement.
 ### Convert-O-Tron 125 ![][shield:restock-0.2.0] 
 ### Convert-O-Tron 250 ![][shield:restock-0.2.0] 
 
-## Others
+## Other
 ### FTX-2 External Fuel Duct ![][shield:restock-0.2.0] ![][shield:redone] ![][shield:variants]
 
 [shield:redone]: https://img.shields.io/badge/Redone-brightgreen.svg

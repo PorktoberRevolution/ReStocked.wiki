@@ -40,7 +40,7 @@ Tiny 0.625m SRB with a great punch - but longer! Deprecated as of Restock+ 1.0.0
 ### STS-1 'Anvil' Solid Rocket Booster ![][shield:deprecated]
 Enormous 1.875m SRB for powerful applications. Deprecated as of Restock+ 1.0.0 and replaced with Castor.
 
-### TCK-1 'Castor' Solid Rocket Booster ![][shield:restock-0.1.0] ![][shield:makinghistory]
+### TCK-1 'Castor' Solid Rocket Booster ![][shield:restock-0.2.0] ![][shield:makinghistory]
 Enormous 1.875m SRB for powerful applications. If Making History is installed, this part is disabled. 
 
 [shield:redone]: https://img.shields.io/badge/Redone-brightgreen.svg

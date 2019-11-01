@@ -8,7 +8,7 @@ List of Squad Science parts that are candidates for replacement.
 ###  Mystery Goo™ Containment Unit ![][shield:restock-0.1.0] ![][shield:redone]
 ###  SC-9001 Science Jr. ![][shield:restock-0.1.0] ![][shield:redone]
 ###  Atmospheric Fluid Spectro-Variometer ![][shield:restock-0.1.0] ![][shield:redone]
-###  SENTINEL Infrared Telescope ![][shield:restock-0.2.0]
+###  SENTINEL Infrared Telescope ![][shield:restock-0.2.0] ![][shield:redone] ![][variants]
 ## Science Containers
 ###  Experiment Storage Unit ![][shield:restock-0.1.0] ![][shield:redone]
 ## Science Labs

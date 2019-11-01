@@ -3,6 +3,7 @@ List of Squad Thermal parts that are candidates for replacement.
 ## Heat Shields
 ### Heat Shield (0.625m) ![][shield:restock-0.1.0] ![][shield:redone] ![][shield:variants]
 ### Heat Shield (1.25m) ![][shield:restock-0.1.0] ![][shield:redone] ![][shield:variants]
+### Heat Shield (1.875m) ![][shield:restock-0.2.0] ![][shield:redone] ![][shield:variants] ![][shield:makinghistory]
 ### Heat Shield (2.5m) ![][shield:restock-0.1.0] ![][shield:redone] ![][shield:variants]
 ### Heat Shield (3.75m) ![][shield:restock-0.1.0] ![][shield:redone] ![][shield:variants]
 ### Heat Shield (10m)  ![][shield:restock-0.2.0] ![][shield:redone]

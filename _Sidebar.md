@@ -38,3 +38,5 @@
 * [Technical Standards](https://github.com/PorktoberRevolution/ReStocked/wiki/Technical-Standards)
 * [Design Standards](https://github.com/PorktoberRevolution/ReStocked/wiki/Design-Standards)
 * [Colours and Palettes](https://github.com/PorktoberRevolution/ReStocked/wiki/Colours-and-Palettes)
+
+[Release Process](https://github.com/PorktoberRevolution/ReStocked/wiki/Release-Procedure)

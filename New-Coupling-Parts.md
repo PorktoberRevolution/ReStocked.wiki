@@ -2,7 +2,7 @@ New parts supplied by Restock+ in the Coupling category.
 ## Decouplers
 ### TD-18 Stack Decoupler ![][shield:restock-0.1.0] ![][shield:makinghistory]
 1.875m stack decoupler. If Making History is installed, this part will not be added.
-### TD-18 Truss Decoupler ![][shield:restock-1.0.0] ![][shield:makinghistory]
+### TD-18 Truss Decoupler ![][shield:restock-0.2.0] ![][shield:makinghistory]
 1.875m hot staging Soyuz decoupler. If Making History is installed, this part will not be added.
 ### TT-14 Decoupler ![][shield:restock-0.1.0] 
 Tiny radial decoupler

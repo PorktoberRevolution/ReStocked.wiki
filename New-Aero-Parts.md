@@ -3,8 +3,8 @@ New parts supplied by Restock+ in the Aerodynamics category.
 ### Miniature Rocket Nose ![][shield:restock-0.2.0]
 0.625m nosecone of suitable for rockets. White and Metal variants.
 
-### Protective Rocket Nose Mk18 ![][shield:restock-0.1.0]
-1.875m nosecone of considerable pointiness. White, Black and White and Grey/Orange variants.
+### Protective Rocket Nose Mk18 ![][shield:restock-0.1.0] ![][shield:makinghistory]
+1.875m nosecone of considerable pointiness. White, Black and White and Grey/Orange variants. Disabled if Making History is installed.
 
 
 [shield:redone]: https://img.shields.io/badge/Redone-brightgreen.svg

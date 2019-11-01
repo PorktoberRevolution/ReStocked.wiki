@@ -11,6 +11,12 @@ List of Squad Engine class parts that are candidates for replacement.
 ### LV-T45 "Swivel" Liquid Fuel Engine  ![][shield:restock-0.1.0] ![][shield:redone] ![][shield:effects] ![][shield:variants]
 ### LV-T30 "Reliant" Liquid Fuel Engine ![][shield:restock-0.1.0] ![][shield:redone] ![][shield:effects] ![][shield:variants]
 ### S3 KS-25 "Vector" Liquid Fuel Engine  ![][shield:restock-0.1.0] ![][shield:redone] ![][shield:effects] ![][shield:variants]
+
+### RV-1 'Cub' Vernier Engine ![][shield:restock-0.2.0] ![][shield:redone] ![][shield:effects] ![][shield:variants] ![][shield:makinghistory]
+### RK-7 'Kodiak' Liquid Fueled Engine ![][shield:restock-0.2.0] ![][shield:redone] ![][shield:effects] ![][shield:variants] ![][shield:makinghistory]
+### RE-J10 'Wolfhound' Liquid Fuel Engin ![][shield:restock-0.2.0] ![][shield:redone] ![][shield:effects] ![][shield:variants] ![][shield:makinghistory]
+### RE-I2 'Skiff' Liquid Fuel Engine ![][shield:restock-0.2.0] ![][shield:redone] ![][shield:effects] ![][shield:variants] ![][shield:makinghistory]
+
 ###  RE-L10 "Poodle" Liquid Fuel Engine ![][shield:restock-0.1.0] ![][shield:redone] ![][shield:effects] ![][shield:variants]
 ###  "Skipper" Liquid Fuel Engine  ![][shield:restock-0.1.0] ![][shield:redone] ![][shield:effects] ![][shield:variants]
 ###  RE-M3 "Mainsail" Liquid Fuel Engine  ![][shield:restock-0.1.0] ![][shield:redone] ![][shield:effects] ![][shield:variants]
@@ -29,6 +35,7 @@ List of Squad Engine class parts that are candidates for replacement.
 ### F3S0 'Shrimp' SRB  ![][shield:restock-1.0.0] ![][shield:redone] ![][shield:effects]
 ### S2-33 'Clydesdale' SRB  ![][shield:restock-1.0.0] ![][shield:redone] ![][shield:effects]
 ### S2-17 'Thoroughbred' SRB ![][shield:restock-1.0.0] ![][shield:redone] ![][shield:effects]
+### THX 'Pollux' SRB ![][shield:restock-0.2.0] ![][shield:redone] ![][shield:effects] ![][shield:variants] ![][shield:makinghistory]
 ## Jet Engines
 ### CR-7 R.A.P.I.E.R. Engine ![][shield:restock-0.1.0] ![][shield:redone] ![][shield:effects]
 ### J-20 "Juno" Basic Jet Engine ![][shield:outscope]

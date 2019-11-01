@@ -16,8 +16,8 @@ List of Squad Electrical parts that are candidates for replacement.
 ### Z-1k Rechargeable Battery Bank ![][shield:restock-0.1.0] ![][shield:redone]
 ### Z-4k Rechargeable Battery Bank ![][shield:restock-0.1.0] ![][shield:redone]
 ## Fuel Cells
-### Fuel Cell ![][shield:restock-0.2.0] ![][shield:redone]
-### Fuel Cell Array  ![][shield:restock-0.2.0] ![][shield:redone]
+### Fuel Cell ![][shield:restock-1.0.0] ![][shield:redone]
+### Fuel Cell Array  ![][shield:restock-1.0.0] ![][shield:redone]
 ## RTGs
 ### PB-NUK Radioisotope Thermoelectric Generator ![][shield:restock-0.1.0] ![][shield:redone]
 
@@ -29,6 +29,6 @@ List of Squad Electrical parts that are candidates for replacement.
 [shield:effects]: https://img.shields.io/badge/Effects-blue.svg
 [shield:makinghistory]: https://img.shields.io/badge/Making_History-5fbdc4.svg
 [shield:restock-0.1.0]: https://img.shields.io/badge/Scope-0.1.0-brightgreen.svg?labelColor=3460a8
-[shield:restock-0.2.0]: https://img.shields.io/badge/Scope-0.2.0-green.svg?labelColor=3460a8
+[shield:restock-1.0.0]: https://img.shields.io/badge/Scope-1.0.0-green.svg?labelColor=3460a8
 [shield:restock-future]: https://img.shields.io/badge/Scope-Future_Release-lightgrey.svg?labelColor=3460a8
 [shield:outscope]: https://img.shields.io/badge/Scope-Not_Planned-grey.svg?labelColor=3460a8

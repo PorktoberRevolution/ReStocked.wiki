@@ -1,18 +1,21 @@
 List of Squad Coupling parts that are candidates for replacement. 
  
 ## Decouplers
-### TD-06 Decoupler ![][shield:restock-0.1.0] ![][shield:redone]
-### TD-12 Decoupler ![][shield:restock-0.1.0] ![][shield:redone]
-### TD-25 Decoupler ![][shield:restock-0.1.0] ![][shield:redone]
-### TD-37 Decoupler ![][shield:restock-0.1.0] ![][shield:redone]
+### TD-06 Decoupler ![][shield:restock-0.1.0] ![][shield:redone] ![][shield:variants]
+### TD-12 Decoupler ![][shield:restock-0.1.0] ![][shield:redone] ![][shield:variants]
+### TD-18 Decoupler ![][shield:restock-0.2.0] ![][shield:redone] ![][shield:variants] ![][shield:makinghistory]
+### Size 1.5 Decoupler ![][shield:restock-0.2.0] ![][shield:redone] ![][shield:makinghistory]
+### TD-25 Decoupler ![][shield:restock-0.1.0] ![][shield:redone] ![][shield:variants]
+### TD-37 Decoupler ![][shield:restock-0.1.0] ![][shield:redone] ![][shield:variants]
 ### TD-38K Decoupler ![][shield:restock-0.1.0] ![][shield:redone]
 ### TD-70 Decoupler ![][shield:restock-0.1.0] ![][shield:redone]
 ### Hydraulic Detachment Manifold ![][shield:restock-0.1.0] ![][shield:redone]
 ## Separators
-### TS-06 Separator ![][shield:restock-0.1.0] ![][shield:redone]
-### TS-12 Separator ![][shield:restock-0.1.0] ![][shield:redone]
-### TS-25 Separator ![][shield:restock-0.1.0] ![][shield:redone]
-### TS-37 Separator ![][shield:restock-0.1.0] ![][shield:redone]
+### TS-06 Separator ![][shield:restock-0.1.0] ![][shield:redone] ![][shield:variants]
+### TS-12 Separator ![][shield:restock-0.1.0] ![][shield:redone] ![][shield:variants]
+### TS-18 Separator![][shield:restock-0.2.0] ![][shield:redone] ![][shield:variants] ![][shield:makinghistory]
+### TS-25 Separator ![][shield:restock-0.1.0] ![][shield:redone] ![][shield:variants]
+### TS-37 Separator ![][shield:restock-0.1.0] ![][shield:redone] ![][shield:variants]
 ## Docking Ports
 ### Inline Clamp-O-Tron![][shield:restock-0.1.0] ![][shield:redone]
 ### Clamp-O-Tron Jr. Docking Port ![][shield:restock-0.1.0] ![][shield:redone]

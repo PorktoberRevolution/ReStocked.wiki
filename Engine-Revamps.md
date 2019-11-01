@@ -14,7 +14,7 @@ List of Squad Engine class parts that are candidates for replacement.
 
 ### RV-1 'Cub' Vernier Engine ![][shield:restock-0.2.0] ![][shield:redone] ![][shield:effects] ![][shield:variants] ![][shield:makinghistory]
 ### RK-7 'Kodiak' Liquid Fueled Engine ![][shield:restock-0.2.0] ![][shield:redone] ![][shield:effects] ![][shield:variants] ![][shield:makinghistory]
-### RE-J10 'Wolfhound' Liquid Fuel Engin ![][shield:restock-0.2.0] ![][shield:redone] ![][shield:effects] ![][shield:variants] ![][shield:makinghistory]
+### RE-J10 'Wolfhound' Liquid Fuel Engine ![][shield:restock-0.2.0] ![][shield:redone] ![][shield:effects] ![][shield:variants] ![][shield:makinghistory]
 ### RE-I2 'Skiff' Liquid Fuel Engine ![][shield:restock-0.2.0] ![][shield:redone] ![][shield:effects] ![][shield:variants] ![][shield:makinghistory]
 
 ###  RE-L10 "Poodle" Liquid Fuel Engine ![][shield:restock-0.1.0] ![][shield:redone] ![][shield:effects] ![][shield:variants]
@@ -31,10 +31,10 @@ List of Squad Engine class parts that are candidates for replacement.
 ### RT-10 "Hammer" Solid Fuel Booster ![][shield:restock-0.1.0] ![][shield:redone] ![][shield:effects]
 ### BACC "Thumper" Solid Fuel Booster ![][shield:restock-0.1.0] ![][shield:redone] ![][shield:effects]
 ### S1 SRB-KD25k "Kickback" Solid Fuel Booster ![][shield:restock-0.1.0] ![][shield:redone] ![][shield:effects]
-### FM1 'Mite' SRB  ![][shield:restock-1.0.0] ![][shield:redone] ![][shield:effects]
-### F3S0 'Shrimp' SRB  ![][shield:restock-1.0.0] ![][shield:redone] ![][shield:effects]
-### S2-33 'Clydesdale' SRB  ![][shield:restock-1.0.0] ![][shield:redone] ![][shield:effects]
-### S2-17 'Thoroughbred' SRB ![][shield:restock-1.0.0] ![][shield:redone] ![][shield:effects]
+### FM1 'Mite' SRB  ![][shield:restock-0.2.0] ![][shield:redone] ![][shield:effects]
+### F3S0 'Shrimp' SRB  ![][shield:restock-0.2.0] ![][shield:redone] ![][shield:effects]
+### S2-33 'Clydesdale' SRB  ![][shield:restock-0.2.0] ![][shield:redone] ![][shield:effects]
+### S2-17 'Thoroughbred' SRB ![][shield:restock-0.2.0] ![][shield:redone] ![][shield:effects]
 ### THX 'Pollux' SRB ![][shield:restock-0.2.0] ![][shield:redone] ![][shield:effects] ![][shield:variants] ![][shield:makinghistory]
 ## Jet Engines
 ### CR-7 R.A.P.I.E.R. Engine ![][shield:restock-0.1.0] ![][shield:redone] ![][shield:effects]

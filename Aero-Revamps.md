@@ -8,7 +8,7 @@ All out of scope
 ### Advanced Nose Cone - Type A ![][shield:restock-0.1.0] ![][shield:redone] ![][shield:variants]
 ### Advanced Nose Cone - Type B ![][shield:restock-0.1.0] ![][shield:redone] ![][shield:variants]
 ### Protective Rocket Nose Mk7 ![][shield:restock-0.1.0] ![][shield:redone] ![][shield:variants]
-### Protective Rocket Nose Cone Mk12A ![][shield:restock-1.0.0] ![][shield:redone] ![][shield:variants]
+### Protective Rocket Nose Cone Mk12A ![][shield:restock-0.2.0] ![][shield:redone] ![][shield:variants]
 ### Tail Connector A ![][shield:restock-future] 
 ### Tail Connector B ![][shield:restock-future]	 
 ## Winglets

@@ -13,7 +13,7 @@ You must locate the correct assets to whitelist - a good way of doing this is by
 
 **Terrier Example**
 
-The Terrier's assets are located under `Squad/Parts/Engine/liquidEngineLV-909_v2/`, so add that file path to your whitelist file. Assu
+The Terrier's assets are located under `Squad/Parts/Engine/liquidEngineLV-909_v2/`, so add that file path to your whitelist file.
 
 # Disable the ModuleManager patch
 
